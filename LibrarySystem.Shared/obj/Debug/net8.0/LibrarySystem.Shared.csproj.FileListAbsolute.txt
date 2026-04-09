@@ -1,0 +1,14 @@
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\LibrarySystem.Shared.csproj.AssemblyReference.cache
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\LibrarySystem.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\LibrarySystem.Shared.AssemblyInfoInputs.cache
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\LibrarySystem.Shared.AssemblyInfo.cs
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\LibrarySystem.Shared.csproj.CoreCompileInputs.cache
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\bin\Debug\net8.0\LibrarySystem.Shared.deps.json
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\bin\Debug\net8.0\LibrarySystem.Shared.runtimeconfig.json
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\bin\Debug\net8.0\LibrarySystem.Shared.dll
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\bin\Debug\net8.0\LibrarySystem.Shared.pdb
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\LibrarySystem.Shared.dll
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\refint\LibrarySystem.Shared.dll
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\LibrarySystem.Shared.pdb
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\LibrarySystem.Shared.genruntimeconfig.cache
+E:\Shaunak\ECode\FC\dotNetProject\LibSys\LibrarySystem.Shared\obj\Debug\net8.0\ref\LibrarySystem.Shared.dll
